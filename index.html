@@ -1,0 +1,91 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>BISHAL SOBDO VANDER</title>
+  <meta name="description" content="Learn Bengali words with clear English meanings, pronunciation, and examples.">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Ccircle cx='32' cy='32' r='32' fill='%232f5d50'/%3E%3Ctext x='32' y='43' text-anchor='middle' font-size='38' fill='white'%3Eঅ%3C/text%3E%3C/svg%3E">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="#" aria-label="BISHAL SOBDO VANDER home">
+      <span class="brand-mark" aria-hidden="true">অ</span>
+      <span>BISHAL SOBDO VANDER</span>
+    </a>
+    <nav aria-label="Main navigation">
+      <a class="active" href="#dictionary">Dictionary</a>
+      <a href="#categories">Categories</a>
+      <a href="#learn">Practice</a>
+    </nav>
+    <button class="theme-toggle" id="themeToggle" type="button" aria-label="Toggle dark mode">
+      <span aria-hidden="true">☾</span>
+    </button>
+  </header>
+
+  <main>
+    <section class="hero" id="dictionary">
+      <div class="hero-copy">
+        <p class="eyebrow">Bengali · English</p>
+        <h1>Find the right<br><em>words.</em></h1>
+        <p class="subtitle">Learn everyday Bengali words with clear meanings and helpful examples.</p>
+      </div>
+
+      <div class="search-panel">
+        <form class="search-box" id="searchForm" role="search">
+          <label class="sr-only" for="searchInput">Search Bengali or English words</label>
+          <svg aria-hidden="true" viewBox="0 0 24 24"><path d="m21 21-4.35-4.35m1.35-5.15a6.5 6.5 0 1 1-13 0 6.5 6.5 0 0 1 13 0Z"/></svg>
+          <input id="searchInput" type="search" autocomplete="off" placeholder="Search a word in Bengali or English…">
+          <button type="submit">Search</button>
+        </form>
+        <div class="quick-searches" aria-label="Popular searches">
+          <span>Try</span>
+          <button type="button" data-search="পানি">পানি</button>
+          <button type="button" data-search="পৃথিবী">পৃথিবী</button>
+          <button type="button" data-search="beautiful">beautiful</button>
+        </div>
+      </div>
+    </section>
+
+    <section class="category-section" id="categories">
+      <div class="section-heading">
+        <div>
+          <p class="eyebrow">Explore</p>
+          <h2>Browse by category</h2>
+        </div>
+        <div class="category-controls">
+          <button id="prevCategory" type="button" aria-label="Previous categories">‹</button>
+          <button id="nextCategory" type="button" aria-label="Next categories">›</button>
+        </div>
+      </div>
+      <div class="category-list" id="categoryList"></div>
+    </section>
+
+    <section class="results-section" id="learn">
+      <div class="section-heading">
+        <div>
+          <p class="eyebrow" id="resultsEyebrow">Featured words</p>
+          <h2 id="resultsTitle">Start learning</h2>
+        </div>
+        <span class="result-count" id="resultCount"></span>
+      </div>
+      <div class="word-grid" id="wordGrid"></div>
+      <div class="empty-state" id="emptyState" hidden>
+        <span>অ</span>
+        <h3>No words found</h3>
+        <p>Try another Bengali or English word.</p>
+        <button type="button" id="clearSearch">Clear search</button>
+      </div>
+    </section>
+  </main>
+
+    <footer class="site-footer">
+      Dictionary entries adapted from <a href="https://github.com/MinhasKamal/BengaliDictionary" target="_blank" rel="noreferrer">BengaliDictionary by Minhas Kamal</a> (GPL-3.0). Meanings can vary by context.
+    </footer>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+    <script src="dictionary-data.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
